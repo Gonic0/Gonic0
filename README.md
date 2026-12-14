@@ -1,21 +1,22 @@
-### Hi, I'm Nicolas
+### Hi, I'm Nicolás
 
-Full-stack developer in Chile (BCNSCHOOL). I build web and mobile products with TypeScript, Next.js, Flutter and AWS.
+I'm a developer from Chile. Most days I build web and mobile apps for real
+clients, the kind of software people use at work and only notice when it breaks.
+I like that. I also like the opposite kind of problem: low-level, weird, and
+nobody's going to hand you the answer.
 
-#### Open source
+That second part is how I ended up in [AnyPS5](https://github.com/boykopovar/AnyPS5),
+a project that turns PS5 games into native PC programs. I started out of curiosity
+and stayed because it's genuinely fun. More than 40 of my changes have been merged,
+mostly about getting it to run on a Mac: GPU, memory and networking. My favourite one
+[emulates 64-bit GPU atomics on hardware that doesn't support them](https://github.com/boykopovar/AnyPS5/pull/25978).
+The rest are [here](https://github.com/boykopovar/AnyPS5/pulls?q=is%3Apr+author%3AGonic0+is%3Amerged).
 
-I'm helping bring [AnyPS5](https://github.com/boykopovar/AnyPS5) to macOS on Apple Silicon, testing builds under Rosetta 2 and investigating graphics and portability issues. I focus on reproducible reports with the tested revision, hardware, measurements and remaining limits.
+My day-to-day stack is TypeScript, Next.js, Flutter and AWS, and lately a lot of
+work with AI agents. Some of what I've built:
 
-- **Code:** [libSceNet fixes for macOS — PR #9231](https://github.com/boykopovar/AnyPS5/pull/9231), covering FreeBSD `inet_pton` rules and socket errors.
-- **Investigation:** [portability-subset findings and a reproduction probe](https://github.com/boykopovar/AnyPS5/pull/10540#issuecomment-6388121653). [The follow-up by maximilianfv](https://github.com/boykopovar/AnyPS5/pull/10540#issuecomment-6396300348) links those findings to PR #10920.
-- **Independent testing:** [before/after validation of #10920 on an M5 Pro](https://github.com/boykopovar/AnyPS5/pull/10920#issuecomment-6398446765), including unchanged failures and the limits of the test setup.
+- [Civika](https://civika.app): software for distributors and wholesalers in Chile that ties orders, warehouse, delivery and collections together.
+- [Galería Miau](https://galeria-miau.vercel.app/): a 3D art gallery in the browser, built with three.js and WebGPU.
 
-#### Projects
-
-[**Galería Miau**](https://github.com/Gonic0/galeria-miau) is an interactive 3D art gallery built with three.js, WebGPU and a WebGL2 fallback. [Try the demo](https://galeria-miau.vercel.app/).
-
-I also build web and mobile products at [Civika](https://civika.app/).
-
-#### Collaborate
-
-Interested in macOS portability, graphics or web/mobile development? Open an issue in the relevant project with a reproduction or an idea to discuss. For AnyPS5, use the [upstream repository](https://github.com/boykopovar/AnyPS5).
+If you have a project in mind, or just want to talk shop, write to me on
+[LinkedIn](https://www.linkedin.com/in/nicogon/). Hablo español e inglés.
